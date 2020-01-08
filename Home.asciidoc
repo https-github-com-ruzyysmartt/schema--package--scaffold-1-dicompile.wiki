@@ -1,0 +1,3 @@
+Welcome to the scaffold-1 wiki!
+Package schema web3
+https://developer.github.com/v4/changelog/2019-11-25-schema-changes/
