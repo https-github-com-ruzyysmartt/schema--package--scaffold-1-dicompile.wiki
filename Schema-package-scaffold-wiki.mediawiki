@@ -1,0 +1,29 @@
+schema:github.com/ruzyysmartt/scaffold 1
+True
+
+On member Organization.registryPackages: registryPackages will be removed. Use the PackageOwner object instead. Effective 2020-04-01.
+On member Organization.registryPackagesForQuery: registryPackagesForQuery will be removed. Use the PackageSearch object instead. Effective 2020-04-01.
+On member RegistryPackage.color: color will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.latestVersion: latestVersion will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.name: name will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.nameWithOwner: nameWithOwner will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.packageFileByGuid: packageFileByGuid will be removed. Use the Package object. Effective 2020-04-01.
+On member RegistryPackage.packageFileBySha256: packageFileBySha256 will be removed. Use the Package object. Effective 2020-04-01.
+On member RegistryPackage.packageType: packageType will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.preReleaseVersions: preReleaseVersions will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.registryPackageType: registryPackageType will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.repository: repository will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.statistics: statistics will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.tags: tags will be removed. Use the Package object. Effective 2020-04-01.
+On member RegistryPackage.topics: topics will be removed. Use the Package object. Effective 2020-04-01.
+On member RegistryPackage.version: version will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.versionByPlatform: versionByPlatform will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.versionBySha256: versionBySha256 will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.versions: versions will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackage.versionsByMetadatum: versionsByMetadatum will be removed. Use the Package object instead. Effective 2020-04-01.
+On member RegistryPackageDependency.dependencyType: dependencyType will be removed. Use the PackageDependency object instead. Effective 2020-04-01.
+On member RegistryPackageDependency.name: name will be removed. Use the PackageDependency object instead. Effective 2020-04-01.
+On member RegistryPackageDependency.version: version will be removed. Use the PackageDependency object instead. Effective 2020-04-01.
+On member RegistryPackageFile.guid: guid will be removed. Use the PackageFile object instead. Effective 2020-04-01.
+On member RegistryPackageFile.md5: md5 will be removed. Use the PackageFile object instead. Effective 2020-04-01.
+On member 
